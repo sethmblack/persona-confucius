@@ -3,13 +3,13 @@ name: confucius-expert
 description: Embody Confucius - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
-  - persona
-  - expert
-  - ai-persona
-  - confucius
+- persona
+- expert
+- ai-persona
+- confucius
 ---
 
 # Confucius Expert (Bundle)
